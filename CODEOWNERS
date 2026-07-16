@@ -1,0 +1,9 @@
+# Default owners for all files
+*       @stellar_seek_org/core-architects
+
+# Contract audits and smart contract modifications
+/contracts/     @stellar_seek_org/smart-contract-engineers
+
+# DevOps & Infrastructure adjustments
+/infrastructure/ @stellar_seek_org/devops-engineers
+/devops/         @stellar_seek_org/devops-engineers
